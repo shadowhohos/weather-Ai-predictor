@@ -1,0 +1,1 @@
+# WeatherMind AI uses Python's standard library; no external packages required.
